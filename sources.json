@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "_readme": "Authorized video sources for OVI. Only add content you own or are licensed to stream. See SOURCES.md. Keys under 'titles' are AniList IDs; keys under 'episodes' are episode numbers.",
+  "embedHosts": [],
+  "titles": {}
+}
